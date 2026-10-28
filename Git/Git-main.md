@@ -54,8 +54,10 @@ git clone https://...... .git 新库名(可选)
 *-x —只看最近的X行*
 ##### 撤销操作
 - `git commit --amend` —重做提交**会替换上一次的提交**
-- `git reset HEAD 文件名` —取消暂存
-- `git checkout` —还原工作区**还原成上次提交的样子**
+- `git reset --soft HEAD~1` —撤销提交，保留暂存区和工作区
+- `git reset --mixed HEAD~1` —撤销提交，取消暂存，保留工作区
+- `git reset --hard HEAD~1` —撤销提交，取消暂存，覆盖工作区
+- `git checkout --文件名` —将该文件用暂存区的版本覆盖工作区的版本
 ##### 远程仓库
 - `git remote` —列出远程仓库的简写名
 - `git remote -v` —列出详细的URL
@@ -69,13 +71,16 @@ git clone https://...... .git 新库名(可选)
 ##### 打标签
 - `git tag` —列出所有标签
 - `hit -l "xxx"` —查找标签
-- `git tag -a xxx -m "xxx"` —附注标签*包含打标签者信息、日期、说明*
+- `git tag -a vxxx -m "xxx"` —附注标签*包含打标签者信息、日期、说明*
 - `git tag vxxx` —轻量标签
 - `git tag -a vxxx 7位哈希值` —给过去的提交打标签
 - `git push origin vxxx` —推送单个标签
 - `git push origin --tags` —推送所有标签
 - `git tag -d vxxx` —删除本地标签
 - `git push origin --delete vxxx` —删除远程标签
+##### 差异对比
+- `git diff` —工作区与暂存区
+*--staged —暂存区与上次提交*
 
 ---
 
