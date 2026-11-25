@@ -96,11 +96,11 @@
 # Markdown 图片语法
 添加图片使用 **"!"** 关键字，在 **"[]"** 中添加代替文本，在 **"()"** 中写图片链接，与链接语法一样可以在链接后加标题文本  
 例如：  
-![一张图片](/Material/sugar-00.png "糖？")  
+![一张图片](../Material/sugar-00.png "糖？")  
 
 也可以对图片添加链接，将上述内容用 **"[]"** 包裹，再在其后用 **"()"** 包裹链接即可  
 例如：  
-[![一张图片](/Material/贾魔司.png "emmm？")]("https://mp.weixin.qq.com/s/VwZ6T8t8_IgDa9NocF3Zqw")
+[![一张图片](../Material/贾魔司.png "emmm？")]("https://mp.weixin.qq.com/s/VwZ6T8t8_IgDa9NocF3Zqw")
 
 # Markdowm 转义字符语法
 也就是把一些在markdown里面有作用的字符 **"\、`、*、_、{}、[]、()、#、+、-、.、!、|"** 表示出来  
