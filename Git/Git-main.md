@@ -1,12 +1,12 @@
 # Git 基础
 ### Git 基本概念
-![工作流程](/Material/git-command.jpg)[^1]
+![工作流程](../Material/git-command.jpg)[^1]
 - **工作区(workspace)** —本地目录
 - **暂存区(stage/index)** —存放在`.git`下的index文件
 - **版本库/本地仓库(local repositort)** —`.git`目录
 - **远程仓库(remote repository)** —服务器上的仓库
 
-![关系](/Material/1352126739_7909.jpg)[^1]
+![关系](../Material/1352126739_7909.jpg)[^1]
 - **未跟踪(Untracked)** —工作区
 - **已跟踪(Tracked)** —暂存区
 - **已修改(modifiled)** —工作区
@@ -26,14 +26,14 @@ git config --global user.email xxxx@xxxx.xxx #提交者邮箱
 ---
 
 ### 创建Git仓库
-1. 把现有文件夹变成 Git 仓库
+- 把现有文件夹变成 Git 仓库
 ``` bash
 cd 项目文件夹
 git init # git初始化
 ```
 *完成后生成`.git`文件夹*
 
-2. 网上克隆仓库
+- 网上克隆仓库
 ```bash
 git clone https://...... .git 新库名(可选)
 ```
